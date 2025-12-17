@@ -29,7 +29,7 @@ leftbuttan.addEventListener("click", ()=>{
     let b = e.parentElement;
     e.checked = false;
     box2.append(b)
-    box2.append(document.createElement("br"));
+    // box2.append(document.createElement("br"));
  })
 })
 
@@ -40,6 +40,6 @@ rightbuttan.addEventListener("click", ()=>{
     let b = e.parentElement;
     e.checked = false;
     box1.append(b)
-    box1.append(document.createElement("br"));
+    // box1.append(document.createElement("br"));
  })
 })
